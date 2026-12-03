@@ -1,3 +1,6 @@
+
+# Deprecated. Hackathon Entry in https://github.com/civictechdc/hackdc2025/tree/main/projects/rules-talk
+
 # Talk to me in Rules
 
 -----
